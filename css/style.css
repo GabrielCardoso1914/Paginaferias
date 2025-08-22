@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nome{
+    color:#000000;
+    background-color:#ffffff;
+    padding: 10px;
+    padding-right: 10px;
+    font-size: 50px;
+    text-align: center;
+}
+.nome1{
+    color:#ffffff;
+    background-color:#000000;
+    padding: 10px;
+    padding-right: 10px;
+     font-size: 30px;
+    text-align: center;
+}
+.nome2{
+    color:#006aff;
+    background-color:#2fff00;
+    padding: 10px;
+    padding-right: 10px;
+     font-size: 30px;
+     margin-block: 10px;
+    text-align: center;
+}
+.nome3{
+    color:#fc9015;
+    background-color:#ffff00;
+    padding: 10px;
+     font-size: 30px;
+     margin-block: 10px;
+    text-align: center;
+}
+.nome4{
+    color:#006aff;
+    background-color:#2fff00;
+    padding: 10px;
+     font-size: 30px;
+     margin-block: 10px;
+    text-align: center;
+}
+body{
+     background-color:#000000;
+    }
